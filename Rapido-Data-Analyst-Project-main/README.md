@@ -92,8 +92,8 @@ The dataset includes the following key columns:
 
 Contributions are welcome! Feel free to fork this repository and submit pull requests with improvements or additional features.       
 
-Premshankar Saini              
+Prakash              
 Data Analyst                             
-LinkedIn Profile: https://www.linkedin.com/in/premshankar-saini-7331102a1/                     
-GitHub Profile: https://github.com/premshankarsaini
+LinkedIn Profile: www.linkedin.com/in/prakash-mawliya-5b6330263                     
+GitHub Profile: https://github.com/prakash-mawliya
 
